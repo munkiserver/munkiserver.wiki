@@ -9,7 +9,7 @@ h3. Using MunkiServer
 * [[MunkiServer Basics]] - Project overview and terminology
 * [[MunkiServer Packages]] - More advanced Package topics
 * [[MunkiServer Permissions]] - Description of the Permissions model and getting the most from MunkiServer permissions
-* [[MunkiServer Tips and Tricks]] - Best practices for MunkiServer
+* [[MunkiServer Tips and Tricks]] - Best practices for Using MunkiServer
 * [[MunkiServer Preflight and Postflight]]
 
 h3. Special Guides
