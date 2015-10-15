@@ -7,11 +7,11 @@ h3. Getting Started
 * [[Using Apache with munkiserver]]
 
 h3. Using munkiserver
-* [[munkiserver Basics]] - Project overview and terminology
-* [[munkiserver Packages]] - More advanced Package topics
-* [[munkiserver Permissions]] - Description of the Permissions model and getting the most from munkiserver permissions
-* [[munkiserver Tips and Tricks]] - Best practices for using munkiserver
-* [[munkiserver Preflight and Postflight]]
+* [[Basics]] - Project overview and terminology
+* [[Packages]] - More advanced Package topics
+* [[Permissions]] - Description of the Permissions model and getting the most from munkiserver permissions
+* [[Tips and Tricks]] - Best practices for using munkiserver
+* [[Preflight and Postflight]]
 
 h3. Special Guides
 * [[Moving to MySQL]] - If you're upgrading from SQLite MySQL Server, follow this guide
