@@ -1,0 +1,50 @@
+When logged in as the root user or someone with elevated permissions, you may be able to click on the _permissions_ tab.
+
+![](./images/header.png)
+
+
+Once there, it you should see a list of Units and Principals. While you can set permissions on a user, it is best to set permissions on a User Group, so that you can re-use permissiosn throughout your Unit.
+
+![](./images/permissions.png)
+
+You should be able to modify the following:
+
+*Bundles*
+
+* Read
+* Modify
+* Create
+* Destroy
+
+*Computer Groups*
+
+* Read
+* Modify
+* Create
+* Destroy
+
+*Computers*
+
+* Read
+* Modify
+* Create
+* Destroy
+
+*Packages*
+
+* Read
+* Modify
+* Create
+* Destroy
+
+*Permissions*
+
+* Read
+* Modify
+
+*User Groups*
+
+* Read
+* Modify
+* Create
+* Destroy
