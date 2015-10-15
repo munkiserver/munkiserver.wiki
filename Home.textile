@@ -6,11 +6,11 @@ h3. Getting started
 * [[Using Apache with munkiserver]]
 * [[Using Apache with munkiserver]]
 
-h3. Using MunkiServer
+h3. Using munkiserver
 * [[munkiserver Basics]] - Project overview and terminology
 * [[munkiserver Packages]] - More advanced Package topics
 * [[munkiserver Permissions]] - Description of the Permissions model and getting the most from munkiserver permissions
-* [[munkiserver Tips and Tricks]] - Best practices for Using munkiserver
+* [[munkiserver Tips and Tricks]] - Best practices for using munkiserver
 * [[munkiserver Preflight and Postflight]]
 
 h3. Special Guides
