@@ -1,6 +1,6 @@
 Welcome to the munkiserver wiki!
 
-h3. Getting started
+h3. Getting Started
 * [[Setup on OS X]]
 * [[Setup on Linux]]
 * [[Using Apache with munkiserver]]
