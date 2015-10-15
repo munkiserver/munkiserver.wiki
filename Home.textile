@@ -3,14 +3,15 @@ Welcome to the munkiserver wiki!
 h3. Getting started
 * [[Setup on OS X]]
 * [[Setup on Linux]]
-* [[Using Apache with munki server]]
+* [[Using Apache with munkiserver]]
+* [[Using Apache with munkiserver]]
 
 h3. Using MunkiServer
-* [[MunkiServer Basics]] - Project overview and terminology
-* [[MunkiServer Packages]] - More advanced Package topics
-* [[MunkiServer Permissions]] - Description of the Permissions model and getting the most from MunkiServer permissions
-* [[MunkiServer Tips and Tricks]] - Best practices for Using MunkiServer
-* [[MunkiServer Preflight and Postflight]]
+* [[munkiserver Basics]] - Project overview and terminology
+* [[munkiserver Packages]] - More advanced Package topics
+* [[munkiserver Permissions]] - Description of the Permissions model and getting the most from munkiserver permissions
+* [[munkiserver Tips and Tricks]] - Best practices for Using munkiserver
+* [[munkiserver Preflight and Postflight]]
 
 h3. Special Guides
 * [[Moving to MySQL]] - If you're upgrading from SQLite MySQL Server, follow this guide
