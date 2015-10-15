@@ -14,7 +14,7 @@ munkiserver is an easy, well thought out way to manage a Munki repository.  You 
 
 *Bundle* - A bundle is a grouping of packages.  
 
-*Package* - Disk images containing installer packages or metapackages containing the software being installed. These can be a custom disk images (.dmg) or sometimes the stock disk image provided by the software developer.
+*Package* - Disk image containing installer packages or metapackages containing the software being installed. These can be a custom disk images (.dmg) or sometimes the stock disk image provided by the software developer.
 
 *Package Branch* - 
 
