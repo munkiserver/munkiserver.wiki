@@ -17,7 +17,7 @@ RAILS_ENV=production rake chore:validate_models #This is important because the M
 sqlite3 <database_name> vacuum
 ```
 
-5. Pull the latest changes from MunkiServer, then apply Trey's branch, finally, get all the gems
+5. Pull the latest changes from munkiserver, then apply Trey's branch, finally, get all the gems
 
 ```sh
 git checkout master
@@ -31,7 +31,7 @@ bundle install
 # Connect to MySQL
 mysql -u <your user> -p
 
-# Create database for Munkiserver
+# Create database for munkiserver
 mysql> CREATE DATABASE <database_name> CHARACTER SET utf8 COLLATE utf8_general_ci;
 ```
 
