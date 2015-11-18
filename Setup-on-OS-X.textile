@@ -6,10 +6,10 @@ h3. Steps
 
 h4. Pre-requisites
 
-* Install ["munki tools"](https://github.com/munki/munki)
-* Xcode ["more details"](https://developer.apple.com/xcode/)
-* Install GIT ["more details"](http://help.github.com/mac-git-installation/)
-* Install RVM ["more detail"](http://rvm.beginrescueend.com/rvm/install/) [1]
+* Install "munki tools":https://github.com/munki/munki
+* Xcode "more details":https://developer.apple.com/xcode/
+* Install GIT "more details":http://help.github.com/mac-git-installation/
+* Install RVM "more details":http://rvm.beginrescueend.com/rvm/install/ [1]
 * Install ImageMagick
 ** There are many ways to install this, compiling from source, fink, macports, hombrew, choose your favorite
 ** If using HomeBrew ["more detail"](http://mxcl.github.com/homebrew/)
