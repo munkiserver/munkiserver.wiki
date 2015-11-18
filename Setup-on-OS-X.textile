@@ -1,4 +1,4 @@
-Instructions on setting up your own munki server.  This was accomplished on a 10.6 server.  Probably, will work for 10.7 server or 10.7/10.6 client.  Thanks to Dan Roque for the added steps!
+Instructions on setting up your own munki server.  This was accomplished on a 10.6 server.  Should work for most Mac OS X servers/client.  Thanks to Dan Roque for the added steps!
 
 *Note: Do not use sudo when installer RVM, gems, or initializing your app -- this will cause permission issues*
 
@@ -6,19 +6,19 @@ h3. Steps
 
 h4. Pre-requisites
 
-* Install "munki tools":http://code.google.com/p/munki/downloads/list tools (version 0.8)
-* Xcode ("more details":http://developer.apple.com/technologies/xcode.html)
-* Install GIT ("more details":http://help.github.com/mac-git-installation/)
-* Install RVM ("more detail":http://rvm.beginrescueend.com/rvm/install/) [1]
+* Install ["munki tools"](https://github.com/munki/munki)
+* Xcode ["more details"](https://developer.apple.com/xcode/)
+* Install GIT ["more details"](http://help.github.com/mac-git-installation/)
+* Install RVM ["more detail"](http://rvm.beginrescueend.com/rvm/install/) [1]
 * Install ImageMagick
 ** There are many ways to install this, compiling from source, fink, macports, hombrew, choose your favorite
-** If using HomeBrew ("more detail":http://mxcl.github.com/homebrew/)
+** If using HomeBrew ["more detail"](http://mxcl.github.com/homebrew/)
 *** @brew install imagemagick@
 * Install MySQL [2]
 ** @brew install brew install mysql@
-* Install Ruby 1.9.3-p0
-** @rvm install 1.9.3-p0@
-** @rvm 1.9.3-p0 --default@ [3]
+* Install Ruby 2.2.2
+** @rvm install 2.2.20@
+** @rvm 2.2.2 --default@ [3]
 ** Close and reopen your terminal
 * Install bundler
 ** @gem install bundler@
@@ -27,7 +27,7 @@ h4. Application setup
 
 * Clone munkiserver
 ** @cd /Library/WebServer/Documents/@ (change path, if you'd like)
-** @git clone git://github.com/jnraine/munkiserver.git@
+** @git clone git://github.com/munkiserver/munkiserver.git@
 * Initialize munkiserver app
 ** @cd /Library/WebServer/Documents/munkiserver/@
 ** @bundle install@
@@ -47,4 +47,4 @@ fn1. Install rvm using normal user, not root (ie. don't use sudo).  rvm installs
 
 fn2. If you're planning to use SQLite, you can comment out the MySQL gem from the Gemfile and skip this step.
 
-fn3. Only do this if you would like to use Ruby 1.9.3 by default.  You can always switch back to your system default by typing @rvm --system --default@
+fn3. Only do this if you would like to use Ruby 2.2.2 by default.  You can always switch back to your system default by typing @rvm --system --default@
