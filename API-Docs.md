@@ -62,18 +62,19 @@ Success Response:
 ```json
 {
   "type": "success",
-  message: "Package successfully uploaded",
-  url: "https://munkiserver.url/unit/packages/package_branch/1.1",
+  "message": "Package successfully uploaded",
+  "url": "https://munkiserver.url/unit/packages/package_branch/1.1",
   "edit_url": "https://munkiserver.url/unit/packages/package_branch/1.1/edit"
 }
 ```
 
 Failure Response:
 
+```json
 {
   "type": "failure",
   "message": "A problem occurred while processing package upload: #{error_message}"
 }
-
+```
 
 
