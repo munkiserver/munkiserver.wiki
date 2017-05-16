@@ -11,11 +11,12 @@ h3. Using munkiserver
 * [[Packages]] - More advanced Package topics
 * [[Permissions]] - Description of the Permissions model and getting the most from munkiserver permissions
 * [[Tips and Tricks]] - Best practices for using munkiserver
-* [[Preflight and Postflight]]
+* [[Preflight and Postflight]] - What do they do and how to use them
+* [[API Docs]] - What API exists and what the endpoints are
 
 h3. Special Guides
 * [[Moving to MySQL]] - If you're upgrading from SQLite MySQL Server, follow this guide
 
-h4. Contributing/Discussion
+h3. Contributing/Discussion
 * "munkiserver-dev mailing list":http://groups.google.com/group/munkiserver-dev
 * [[Future Directions]]
