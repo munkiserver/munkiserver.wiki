@@ -1,10 +1,10 @@
-While not required to use munkiserver, we have included both a preflight and postflight script to be installed on your munki clients. These scrips primarily set the correct ClientIdentifier, per machine, and post various log and system profile files back to munkiserver after a munki run.  You can find these files at `scripts/munki_scripts/` or view on [Github](https://github.com/munkiserver/munkiserver/tree/master/script/munki_scripts)
+While not required to use munkiserver, munkiserver includes both a preflight and postflight script to be installed on your munki clients. These scrips primarily set the correct ClientIdentifier, per machine, and post various log and system profile files back to munkiserver after a munki run.  You can find these files at `scripts/munki_scripts/` or view on [Github](https://github.com/munkiserver/munkiserver/tree/master/script/munki_scripts)
 
 We've also included a few extra features that may expand the functionality of munkiserver over time, notes below.
 
 ## BlockUpdate Preflight
 
-For some labs, you may not desire machines to apply updates during the day.  While it would be possible to modify the munki launchd tasks, it can be quite confusing and tedious.  There is now some functionality in the preflight script which will optionally block updates from a specific time. This functionality is totally optional, and admins have to 'opt in' to this feature. To opt in, will need to set values in /Library/Preferences/ManagedInstalls.plist under the key names `BlockUpdateStartTime` and `BlockUpdateEndTime` and `BlockUpdateDays`
+For some environments, you may not desire machines to apply updates during the day.  While it would be possible to modify the munki launchd tasks, it can be quite confusing and tedious.  There is now some functionality in the preflight script which will optionally block updates from a specific time. This functionality is totally optional, and admins have to 'opt in' to this feature. To opt in, will need to set values in /Library/Preferences/ManagedInstalls.plist under the key names `BlockUpdateStartTime` and `BlockUpdateEndTime` and `BlockUpdateDays`
 
 * BlockUpdateStartTime - Start time of block update in 24 time, (e.g. "08:00")
 * BlockUpdateEndTime   - End time of block update in 24 time, (e.g. "18:00")
