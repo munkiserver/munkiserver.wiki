@@ -1,10 +1,10 @@
-Instructions on setting up your own munki server.  This was accomplished on a 10.6 server.  Should work for most Mac OS X servers/client.  Thanks to Dan Roque for the added steps!
+Instructions on setting up your own munkiserver.  This was accomplished on a 10.6 server.  This should work for most Mac OS X servers/client.  Thanks to Dan Roque for the added steps!
 
 *Note: Do not use sudo when installer RVM, gems, or initializing your app -- this will cause permission issues*
 
 h3. Steps
 
-h4. Pre-requisites
+h4. Prerequisites
 
 * Install "munki tools":https://github.com/munki/munki
 * Xcode "more details":https://developer.apple.com/xcode/
