@@ -41,6 +41,8 @@ h4. Application setup
 * Connect to server
 ** @http://servername:3000@ (development) or @http://servername:80@ (production)
 
+Here's a very quick screencast on getting MunkiServer up and running: "Up and Running with MunkiServer":https://vimeo.com/43670656
+
 h3. Notes
 
 fn1. Install rvm using normal user, not root (ie. don't use sudo).  rvm installs with root are more complicated and do not provide any benefit.
