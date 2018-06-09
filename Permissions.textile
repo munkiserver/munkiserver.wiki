@@ -1,9 +1,9 @@
-When logged in as the root user or someone with elevated permissions, you may be able to click on the _permissions_ tab.
+When logged in as the root user or as a user with elevated permissions, you may be able to click on the _permissions_ tab.
 
 !https://raw.githubusercontent.com/wiki/Munkiserver/munkiserver/images/header.png(Header)!
 
 
-Once there, it you should see a list of Units and Principals. While you can set permissions on a user, it is best to set permissions on a User Group, so that you can re-use permissions throughout your Unit.
+Once there, it you should see a list of **Units** and **Principals**. While you can set permissions on a user, it is best to set permissions on a User Group, so that you can re-use permissions throughout your Unit.
 
 !https://raw.githubusercontent.com/wiki/Munkiserver/munkiserver/images/permissions.png(Permissions)!
 
