@@ -1,4 +1,6 @@
-munkiserver is an easy, well thought out way to manage a Munki repository.  You no longer have to manually edit several plists, generate new catalogs, or futz with pkginfo files. munkiserver serves the same files that a standard Munki repo hosts, but does so with a slick user interface and some clever dynamic programming.  munkiserver uses a 1:1 methodology, where each client receives it's own manifest.  munkiserver also has the ability to group computers in computer groups and install/uninstall/optionally install applications individually or in a bundle (a grouping of packages).  Below is some common terminology used in munkiserver.
+munkiserver is an easy, well thought out way to manage a Munki repository.
+
+You no longer have to manually edit several plists, generate new catalogs, or futz with pkginfo files. munkiserver serves the same files that a standard Munki repo hosts, but does so with a slick user interface and some clever dynamic programming.  munkiserver uses a 1:1 methodology, where each client receives it's own manifest.  munkiserver also has the ability to group computers in computer groups and install/uninstall/optionally install applications individually or in a bundle (a grouping of packages).  Below is some common terminology used in munkiserver.
 
 *User* - Definition is still pending based on LDAP work
 
