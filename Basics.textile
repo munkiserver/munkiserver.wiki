@@ -20,13 +20,13 @@ h3. Common terminology used in munkiserver
 
 *Package* - Disk image containing installer packages, metapackages, applications, etc. containing the software or file being installed. These can be a custom disk images (.dmg) or sometimes the stock disk image provided by the software developer. A package is installed with a unique version number.
 
-*Package Branch* - The unique name given to the group of package versions. For example, Package Branch name is 'Firefox' and contains versions '40.0.3', '40.0.2', and '40.0.0'. 
+*Package Branch* - The unique name given to the group of package versions. For example, Package Branch name is 'Firefox' and contains versions '40.0.3', '40.0.2', and '40.0.0'.
+
+h3. To gain an understanding of the features of a basic Munki repo, try these resources:
+* The Munki wiki: "https://github.com/munki/munki/wiki":https://github.com/munki/munki/wiki
+* Munki Troubleshooting tips: "https://github.com/munki/munki/wiki/Troubleshooting":https://github.com/munki/munki/wiki/Troubleshooting
+* Munki Discussion group: "http://groups.google.com/group/munki-discuss":http://groups.google.com/group/munki-discuss
 
 h3. Notes
 
 fn1. For those from a "Munki":https://github.com/munki background, catalogs are generated from a Unit/Environment pair.  For instance, there might be a _Library Production_ or a _Marketing Staging_ catalog.
-
-To gain a basic understanding of the features of a basic Munki repo, try these resources:
-* The Munki wiki: https://github.com/munki/munki/wiki
-* Troubleshooting tips: https://github.com/munki/munki/wiki/Troubleshooting
-* Discussion group: http://groups.google.com/group/munki-discuss
