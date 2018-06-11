@@ -10,7 +10,8 @@ Clients are in a 1-1 relationship with the server (i.e. each client has their ow
 * Assigning user/group permissions
 * Viewing which packages have updates (uses www.macupdate.com to check)
 * Viewing warranty information
-* Add and remove printers using the nopkg Method
+* Install available Apple Software Updates (users don't need to be administrators)
 * The list goes on …
 
 Munkiserver is a good solution for environments that require a shared management platform that allows units to share managed installs with each other, as well as control and secure specific managed installs for use in one (or more) unit.
+
