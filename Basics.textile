@@ -2,7 +2,7 @@ munkiserver is an easy, well thought out way to manage a Munki repository.
 
 You no longer have to manually edit several plists, generate new catalogs, or futz with pkginfo files. munkiserver serves the same files that a standard Munki repo hosts, and does so with a slick user interface and some clever dynamic programming.  munkiserver uses a 1:1 methodology, where each client receives it's own manifest.  munkiserver also has the ability to group computers in computer groups and install/uninstall/optionally install applications individually or in a bundle (a grouping of packages).
 
-h3. Common terminology used in munkiserver
+h2. Common terminology used in munkiserver
 
 *User* - Definition is still pending based on LDAP work
 
@@ -22,7 +22,7 @@ h3. Common terminology used in munkiserver
 
 *Package Branch* - The unique name given to the group of package versions. For example, Package Branch name is 'Firefox' and contains versions '40.0.3', '40.0.2', and '40.0.0'.
 
-h3. To gain an understanding of the features of a basic Munki repo, try these resources:
+h2. To gain an understanding of the features of a basic Munki repo, try these resources:
 * The Munki wiki: "https://github.com/munki/munki/wiki":https://github.com/munki/munki/wiki
 * Munki Troubleshooting tips: "https://github.com/munki/munki/wiki/Troubleshooting":https://github.com/munki/munki/wiki/Troubleshooting
 * Munki Discussion group: "http://groups.google.com/group/munki-discuss":http://groups.google.com/group/munki-discuss
