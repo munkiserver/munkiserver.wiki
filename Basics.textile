@@ -1,6 +1,8 @@
 munkiserver is an easy, well thought out way to manage a Munki repository.
 
-You no longer have to manually edit several plists, generate new catalogs, or futz with pkginfo files. munkiserver serves the same files that a standard Munki repo hosts, but does so with a slick user interface and some clever dynamic programming.  munkiserver uses a 1:1 methodology, where each client receives it's own manifest.  munkiserver also has the ability to group computers in computer groups and install/uninstall/optionally install applications individually or in a bundle (a grouping of packages).  Below is some common terminology used in munkiserver.
+You no longer have to manually edit several plists, generate new catalogs, or futz with pkginfo files. munkiserver serves the same files that a standard Munki repo hosts, and does so with a slick user interface and some clever dynamic programming.  munkiserver uses a 1:1 methodology, where each client receives it's own manifest.  munkiserver also has the ability to group computers in computer groups and install/uninstall/optionally install applications individually or in a bundle (a grouping of packages).
+
+h3. Common terminology used in munkiserver
 
 *User* - Definition is still pending based on LDAP work
 
@@ -22,4 +24,9 @@ You no longer have to manually edit several plists, generate new catalogs, or fu
 
 h3. Notes
 
-fn1. For those from a Munki background, catalogs are generated from a Unit/Environment pair.  For instance, there might be a _Library Production_ or a _Marketing Staging_ catalog.
+fn1. For those from a "Munki":https://github.com/munki background, catalogs are generated from a Unit/Environment pair.  For instance, there might be a _Library Production_ or a _Marketing Staging_ catalog.
+
+To gain a basic understanding of the features of a basic Munki repo, try these resources:
+* The Munki wiki: https://github.com/munki/munki/wiki
+* Troubleshooting tips: https://github.com/munki/munki/wiki/Troubleshooting
+* Discussion group: http://groups.google.com/group/munki-discuss
