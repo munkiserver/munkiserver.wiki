@@ -4,7 +4,7 @@ The [NGINX](https://www.nginx.com/) Application Platform includes NGINX Plus for
 
 ## Installation Instructions
 
-h1. Homebrew
+# Homebrew
 
 h2. Nginx
 
