@@ -1,4 +1,4 @@
-While not required to use munkiserver, munkiserver includes both a preflight and postflight script to be installed on your munki clients. These scrips primarily set the correct ClientIdentifier, per machine, and post various log and system profile files back to munkiserver after a munki run.  You can find these files at `scripts/munki_scripts/` or view on [Github](https://github.com/munkiserver/munkiserver/tree/master/script/munki_scripts)
+While it is not required to use munkiserver, munkiserver includes both a preflight and postflight script to be installed on your munki clients. These scrips primarily set the correct ClientIdentifier, per machine, and post various log and system profile files back to munkiserver after a munki run.  You can find these files at `scripts/munki_scripts/` or view on [Github](https://github.com/munkiserver/munkiserver/tree/master/script/munki_scripts)
 
 We've also included a few extra features that may expand the functionality of munkiserver over time, notes below.
 
