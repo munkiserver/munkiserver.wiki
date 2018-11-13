@@ -61,3 +61,5 @@ h3. Notes
 fn1. Replace the "munki.local" with your servers FQDN and the "/path/to/your/munkiserver/public" with the path to the public directory within your munki server directory.
 
 fn2. If experiencing @/usr/sbin/apachectl: line 82: ulimit: open files: cannot modify limit: Invalid argument@ "see here":http://blog.deversus.com/2010/11/mac-os-1065-apachectl-usrsbinapachectl-line-82-ulimit-open-files-cannot-modify-limit-invalid-argument/.
+
+Go here for more information on "Installing Passenger + Apache":https://www.phusionpassenger.com/library/install/apache/install/oss/rubygems_rvm/
