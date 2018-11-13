@@ -4,4 +4,10 @@ The [NGINX](https://www.nginx.com/) Application Platform includes NGINX Plus for
 
 ## Installation Instructions
 
-Will be updated at a later time ...
+h3. Homebrew
+
+h3. Nginx
+
+h3. PHP
+
+h3. MySQL
