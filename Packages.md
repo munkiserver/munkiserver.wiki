@@ -6,9 +6,11 @@ If you have munkiserver running on an OSX-based server, it's a matter of point a
 
 If you have munkiserver running on an Linux-based server, you need run a simple command to create the makepkginfo.
 
-Tool: makepkginfo
+**Quick tip:** Generate a pkginfo plist using makepkginfo and upload it. On an admin machine, open Terminal, and you will need to type: `/usr/local/munki/makepkginfo /path/to/dmg > /path/to/dmg.plist`
 
-Creates a managed install pkginfo plist given an Installer item:
+A real world example of making a plist file for a .dmg called "vuex6496" in a folder called "Munki to be Uploaded" on the the user "Admin" Desktop: `/usr/local/munki/makepkginfo /Users/Admin/Desktop/Munki\ to\ be\ Uploaded/vuex6496.dmg > /Users/Admin/Desktop/Munki\ to\ be\ Uploaded/vuex6496.plist`
+
+makepkginfo creates a managed install pkginfo plist given an Installer item:
 a .pkg, a .mpkg, a .mobileconfig profile, or a .dmg containing a .pkg or .mpkg at the root of the mounted disk image.
 
 makepkginfo now also supports a few other dmg types:
