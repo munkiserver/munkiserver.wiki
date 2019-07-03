@@ -17,7 +17,7 @@ makepkginfo now also supports a few other dmg types:
   1. Drag-and-drop application dmgs
   1. Adobe CS4 Update installer dmgs
   1. DMGs containing Adobe CS4 Deployment Toolkit packages and install files
-  1. (Adobe CS5/CS6/CC products are also supported, but generally must be repackaged with AAMEE or CCP. See [[Munki And Adobe CS5]], [[Munki And Adobe CS6]] and other wiki documentation for more info.)
+  1. (Adobe CS5/CS6/CC products are also supported, but generally must be repackaged with AAMEE or CCP. See Munki And Adobe CS5, Munki And Adobe CS6 and other wiki documentation for more info.)
 
 You may also pass items that are installed by the package using the '-f' flag. 
 These are added to the 'installs' key of the catalog item plist and are used when 
